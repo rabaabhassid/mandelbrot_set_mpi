@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{159C81DC-4F3C-4676-98CB-0CE6E894A817}|rabab_asssigmnet_parallel.vcxproj|C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\dynamic_parallel_assimemnt_rabab.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{159C81DC-4F3C-4676-98CB-0CE6E894A817}|rabab_asssigmnet_parallel.vcxproj|solutionrelative:dynamic_parallel_assimemnt_rabab.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159C81DC-4F3C-4676-98CB-0CE6E894A817}|rabab_asssigmnet_parallel.vcxproj|C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\rabab_asssigmnet_parallel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{159C81DC-4F3C-4676-98CB-0CE6E894A817}|rabab_asssigmnet_parallel.vcxproj|solutionrelative:rabab_asssigmnet_parallel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "rabab_asssigmnet_parallel.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\rabab_asssigmnet_parallel.cpp",
+              "RelativeDocumentMoniker": "rabab_asssigmnet_parallel.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\rabab_asssigmnet_parallel.cpp",
+              "RelativeToolTip": "rabab_asssigmnet_parallel.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-02T12:59:39.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dynamic_parallel_assimemnt_rabab.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\dynamic_parallel_assimemnt_rabab.cpp",
+              "RelativeDocumentMoniker": "dynamic_parallel_assimemnt_rabab.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\rabab_asssigmnet_parallel\\dynamic_parallel_assimemnt_rabab.cpp",
+              "RelativeToolTip": "dynamic_parallel_assimemnt_rabab.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-02T16:26:27.455Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
